@@ -147,6 +147,7 @@ assets/images/originals/
 
 # Videos grandes
 *.mp4
+!assets/video/chronos.mp4
 *.avi
 *.mov
 *.wmv
